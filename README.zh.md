@@ -84,7 +84,7 @@ cmake -B build -DCMAKE_PREFIX_PATH="C:/Qt/6.8.2/mingw_64"
 include(FetchContent)
 FetchContent_Declare(
     WinGlobalShortcut
-    GIT_REPOSITORY https://github.com/yourusername/WinGlobalShortcut.git
+    GIT_REPOSITORY https://github.com/leejkee/WinGlobalShortcut.git
     GIT_TAG        v1.0.0
 )
 FetchContent_MakeAvailable(WinGlobalShortcut)
